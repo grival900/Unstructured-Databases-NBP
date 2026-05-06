@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xsd:schema xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+    
+    <xsd:element name="SYSTEM">
+        <xsd:complexType>
+            <xsd:sequence>
+                <xsd:element name="ARTISTS" type="ArtistsType"/>
+                <xsd:element name="RENTS" type="RentsType"/>
+                <xsd:element name="CDs" type="CDsType"/>
+                <xsd:element name="CLIENTS" type="ClientsType"/>
+            </xsd:sequence>
+        </xsd:complexType>
+    </xsd:element>
+    
+    <!--Types for reusing-->
+    
+    <xsd:simpleType name="StateType">
+        <xsd:restriction base="xsd:string">
+            <xsd:enumeration value="0"/>
+            <xsd:enumeration value="1"/>
+            <xsd:enumeration value="2"/>
+            <xsd:enumeration value="functional"/>
+            <xsd:enumeration value="slightly damaged"/>
+            <xsd:enumeration value="damaged"/>            
+        </xsd:restriction>
+    </xsd:simpleType>
+    
+    <xsd:simpleType name="OccupiedType">
+        <xsd:restriction base="xsd:string">
+            <xsd:enumeration value="0"/>
+            <xsd:enumeration value="1"/>
+            <xsd:enumeration value="free"/>
+            <xsd:enumeration value="occupied"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    
+    <xsd:simpleType name="EmailType">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[a-zA-Z0-9_.\-]+@[a-zA-Z0-9_.\-]+\.[a-zA-Z]{2,}"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    
+    <xsd:simpleType name="PhoneType">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="75[0-9]-[1-9]{4}"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    
+    <xsd:complexType name="DetailAddressType">
+            <xsd:sequence>
+                <xsd:element name="street">
+                    <xsd:simpleType>
+                        <xsd:restriction base="xsd:string">
+                            <xsd:pattern value="[a-zA-Z]+"/>
+                        </xsd:restriction>
+                    </xsd:simpleType>        
+                </xsd:element>
+                <xsd:element name="number">
+                    <xsd:simpleType>
+                        <xsd:restriction base="xsd:string">
+                            <xsd:pattern value="[0-9]+"/>
+                        </xsd:restriction>
+                    </xsd:simpleType>        
+                </xsd:element>
+            </xsd:sequence>
+    </xsd:complexType>
+    
+    <xsd:simpleType name="SimpleAddressType">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="[a-zA-Z]+ St\. [0-9]{1,2}"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    
+    <xsd:complexType name="AddressType">
+        <xsd:choice minOccurs="0">
+            <xsd:element name="detailAddress" type="DetailAddressType"/>
+            <xsd:element name="simpleAddress" type="SimpleAddressType"/>
+        </xsd:choice>
+    </xsd:complexType>
+    
+    <xsd:simpleType name="PriceType">
+        <xsd:restriction base="xsd:string">
+            <xsd:pattern value="\$[0-9]+\.[0-9]{2}"/>
+        </xsd:restriction>
+    </xsd:simpleType>
+    
+    <!--Element Types-->
+    
+    <!--CLIENTS-->
+    
+    <xsd:complexType name="ClientsType">
+        <xsd:sequence>
+            <xsd:element name="CLIENT" type="ClientType" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    
+    <xsd:complexType name="ClientType">
+        <xsd:sequence>
+            <xsd:element name="NAME" type="xsd:string"/>
+            <xsd:element name="SURNAME" type="xsd:string"/>
+            <xsd:element name="ADDRESS" type="AddressType" minOccurs="0"/>
+            <xsd:element name="EMAIL" type="EmailType"/>
+            <xsd:element name="PHONE_NUMBER" type="PhoneType" minOccurs="0" maxOccurs="unbounded"/>
+        </xsd:sequence>
+        <xsd:attribute name="ID" type="xsd:ID" use="required"/>
+    </xsd:complexType>
+    
+    <!--RENTS-->
+    
+    <xsd:complexType name="RentsType">
+        <xsd:sequence>
+            <xsd:element name="RENT" type="RentType" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    
+    <xsd:complexType name="RentType">
+        <xsd:sequence>
+            <xsd:element name="FROM_DATE" type="xsd:date"/>
+            <xsd:element name="RETURN_STATE" type="StateType" minOccurs="0"/>
+            <xsd:element name="RETURN_DATE" type="xsd:date" minOccurs="0"/>
+        </xsd:sequence>
+        <xsd:attribute name="ID" type="xsd:ID" use="required"/>
+        <xsd:attribute name="ClientID" type="xsd:IDREF" use="required"/>
+        <xsd:attribute name="CDID" type="xsd:IDREF" use="required"/>
+    </xsd:complexType>
+    
+    <!--CDs-->
+    
+    <xsd:complexType name="CDsType">
+        <xsd:sequence>
+            <xsd:element name="CD" type="CDType" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    
+    <xsd:complexType name="CDType">
+        <xsd:sequence>
+            <xsd:element name="OCCUPIED" type="OccupiedType"/>
+            <xsd:element name="STATE" type="StateType"/>
+        </xsd:sequence>
+        <xsd:attribute name="ID" type="xsd:ID" use="required"/>
+        <xsd:attribute name="AlbumID" type="xsd:IDREF" use="required"/>
+    </xsd:complexType>
+    
+    <!--ALBUMS-->
+    
+    <xsd:complexType name="AlbumsType">
+        <xsd:sequence>
+            <xsd:element name="ALBUM" type="AlbumType" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    
+    <xsd:complexType name="AlbumType">
+        <xsd:sequence>
+            <xsd:element name="NAME" type="xsd:string"/>
+            <xsd:element name="RELEASE_YEAR" type="xsd:gYear" minOccurs="0"/>
+            <xsd:element name="PRICE_TYPE" type="PriceType"/>
+        </xsd:sequence>
+        <xsd:attribute name="ID" type="xsd:ID" use="required"/>
+        <xsd:attribute name="ArtistID" type="xsd:IDREF" use="required"/>
+    </xsd:complexType>
+    
+    <!--ARTISTS-->
+    
+    <xsd:complexType name="ArtistsType">
+        <xsd:sequence>
+            <xsd:element name="ARTIST" type="ArtistType" maxOccurs="unbounded"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    
+    <xsd:complexType name="ArtistType">
+        <xsd:sequence>
+            <xsd:element name="NAME" type="xsd:string"/>
+            <xsd:element name="COUNTRY" type="xsd:string"/>
+            <xsd:element name="GENRE" type="xsd:string" minOccurs="0" maxOccurs="unbounded"/>
+            <xsd:choice minOccurs="0">
+                <xsd:element name="GROUP" type="ArtistGroupType"/>
+                <xsd:element name="SINGER" type="ArtistSingerType"/>
+                <xsd:element name="DJ" type="ArtistDJType"/>
+            </xsd:choice>
+            <xsd:element name="ALBUMS" type="AlbumsType" minOccurs="0"/>
+        </xsd:sequence>
+        <xsd:attribute name="ID" type="xsd:ID" use="required"/>
+    </xsd:complexType>
+    
+    <xsd:complexType name="ArtistDJType">
+        <xsd:sequence>
+            <xsd:element name="YEAR_STARTED_PERFORMING" type="xsd:gYear"/>
+            <xsd:element name="NET_WORTH" type="xsd:positiveInteger" minOccurs="0"/>
+            <xsd:element name="YEAR_OF_BIRTH" type="xsd:gYear" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    
+    <xsd:complexType name="ArtistGroupType">
+        <xsd:sequence>
+            <xsd:element name="YEAR_FORMED" type="xsd:gYear"/>
+            <xsd:element name="NUMBER_OF_MEMBERS" type="xsd:positiveInteger"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    
+    <xsd:complexType name="ArtistSingerType">
+        <xsd:sequence>
+            <xsd:element name="YEAR_STARTED_PERFORMING" type="xsd:gYear"/>
+            <xsd:element name="YEAR_OF_BIRTH" type="xsd:gYear" minOccurs="0"/>
+        </xsd:sequence>
+    </xsd:complexType>
+    
+</xsd:schema>

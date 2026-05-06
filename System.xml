@@ -1,0 +1,2053 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SYSTEM>
+   <ARTISTS>
+      <ARTIST ID="1">
+         <NAME>Metallica</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Metal</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1981</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>9</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="1" ArtistID="1">
+               <NAME>Master Of Pupets</NAME>
+               <RELEASE_YEAR>1986</RELEASE_YEAR>
+               <PRICE>$10.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="2" ArtistID="1">
+               <NAME>Metallica</NAME>
+               <RELEASE_YEAR>1991</RELEASE_YEAR>
+               <PRICE>$12.99</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="2">
+         <NAME>Disturbed</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Metal</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1994</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>6</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="3" ArtistID="2">
+               <NAME>Believe</NAME>
+               <RELEASE_YEAR>2002</RELEASE_YEAR>
+               <PRICE>$8.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="4" ArtistID="2">
+               <NAME>Evolution</NAME>
+               <RELEASE_YEAR>2018</RELEASE_YEAR>
+               <PRICE>$15.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="5" ArtistID="2">
+               <NAME>Immortalized</NAME>
+               <RELEASE_YEAR>2015</RELEASE_YEAR>
+               <PRICE>$16.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="6" ArtistID="2">
+               <NAME>Indestructible</NAME>
+               <RELEASE_YEAR>2008</RELEASE_YEAR>
+               <PRICE>$14.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="3">
+         <NAME>The Backstreet Boys</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Pop</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1993</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>10</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="7" ArtistID="3">
+               <NAME>Millennium</NAME>
+               <RELEASE_YEAR>1999</RELEASE_YEAR>
+               <PRICE>$9.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="4">
+         <NAME>Iron Maiden</NAME>
+         <COUNTRY>UK</COUNTRY>
+         <GENRE>Metal</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1975</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>17</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="8" ArtistID="4">
+               <NAME>Fear of the Dark</NAME>
+               <RELEASE_YEAR>1992</RELEASE_YEAR>
+               <PRICE>$9.99</PRICE>
+            </ALBUM>
+            <ALBUM ID="9" ArtistID="4">
+               <NAME>Peace of Mind</NAME>
+               <PRICE>$5.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="5">
+         <NAME>Placebo</NAME>
+         <COUNTRY>UK</COUNTRY>
+         <GENRE>Alternative Rock</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1994</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>3</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="10" ArtistID="5">
+               <NAME>Sleeping with Ghosts</NAME>
+               <RELEASE_YEAR>2003</RELEASE_YEAR>
+               <PRICE>$7.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="6">
+         <NAME>Coldplay</NAME>
+         <COUNTRY>UK</COUNTRY>
+         <GENRE>Pop</GENRE>
+         <GENRE>Alternative Rock</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1996</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>5</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="11" ArtistID="6">
+               <NAME>Viva la Vida or Death and all his Friends</NAME>
+               <RELEASE_YEAR>2008</RELEASE_YEAR>
+               <PRICE>$8.99</PRICE>
+            </ALBUM>
+            <ALBUM ID="12" ArtistID="6">
+               <NAME>A Head Full of Dreams</NAME>
+               <RELEASE_YEAR>2015</RELEASE_YEAR>
+               <PRICE>$16.50</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="7">
+         <NAME>Blink 182</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Rock</GENRE>
+         <GENRE>Pop Punk</GENRE>
+         <GENRE>Punk Rock</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1992</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>12</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="13" ArtistID="7">
+               <NAME>Enema of the State</NAME>
+               <RELEASE_YEAR>1999</RELEASE_YEAR>
+               <PRICE>$5.99</PRICE>
+            </ALBUM>
+            <ALBUM ID="14" ArtistID="7">
+               <NAME>Blink-182</NAME>
+               <RELEASE_YEAR>2003</RELEASE_YEAR>
+               <PRICE>$17.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="15" ArtistID="7">
+               <NAME>Nine</NAME>
+               <RELEASE_YEAR>2019</RELEASE_YEAR>
+               <PRICE>$10.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="8">
+         <NAME>The Offspring</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Pop Punk</GENRE>
+         <GENRE>Punk Rock</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1984</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>7</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="16" ArtistID="8">
+               <NAME>Smash</NAME>
+               <RELEASE_YEAR>1994</RELEASE_YEAR>
+               <PRICE>$6.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="9">
+         <NAME>Simple Plan</NAME>
+         <COUNTRY>Canada</COUNTRY>
+         <GENRE>Pop Punk</GENRE>
+         <GENRE>Punk Rock</GENRE>
+         <GENRE>Power Pop</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1999</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>5</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="17" ArtistID="9">
+               <NAME>No Pads, No Helmets...</NAME>
+               <RELEASE_YEAR>2002</RELEASE_YEAR>
+               <PRICE>$18.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="10">
+         <NAME>Bowling For Soup</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Pop Punk</GENRE>
+         <GENRE>Punk Rock</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1994</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>5</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="18" ArtistID="10">
+               <NAME>A Hangover You Don't Deserve</NAME>
+               <RELEASE_YEAR>2004</RELEASE_YEAR>
+               <PRICE>$15.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="19" ArtistID="10">
+               <NAME>The Great Burrito Extortion Case</NAME>
+               <RELEASE_YEAR>2006</RELEASE_YEAR>
+               <PRICE>$14.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="11">
+         <NAME>Linkin Park</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Alternative Rock</GENRE>
+         <GENRE>Alternative Metal</GENRE>
+         <GENRE>Rap rock</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1996</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>9</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="20" ArtistID="11">
+               <NAME>Meteora</NAME>
+               <RELEASE_YEAR>2003</RELEASE_YEAR>
+               <PRICE>$8.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="21" ArtistID="11">
+               <NAME>One More Light</NAME>
+               <RELEASE_YEAR>2017</RELEASE_YEAR>
+               <PRICE>$14.99</PRICE>
+            </ALBUM>
+            <ALBUM ID="22" ArtistID="11">
+               <NAME>Hybrid Theory</NAME>
+               <RELEASE_YEAR>2000</RELEASE_YEAR>
+               <PRICE>$13.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="12">
+         <NAME>Aerosmith</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Hard Rock</GENRE>
+         <GROUP>
+            <YEAR_FORMED>1970</YEAR_FORMED>
+            <NUMBER_OF_MEMBERS>10</NUMBER_OF_MEMBERS>
+         </GROUP>
+         <ALBUMS>
+            <ALBUM ID="23" ArtistID="12">
+               <NAME>Aerosmith</NAME>
+               <RELEASE_YEAR>1975</RELEASE_YEAR>
+               <PRICE>$10.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="13">
+         <NAME>Eminem</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Hip Hop</GENRE>
+         <SINGER>
+            <YEAR_STARTED_PERFORMING>1988</YEAR_STARTED_PERFORMING>
+            <YEAR_OF_BIRTH>1972</YEAR_OF_BIRTH>
+         </SINGER>
+         <ALBUMS>
+            <ALBUM ID="24" ArtistID="13">
+               <NAME>The Slim Shady LP</NAME>
+               <RELEASE_YEAR>1999</RELEASE_YEAR>
+               <PRICE>$7.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="25" ArtistID="13">
+               <NAME>The Eminem Show</NAME>
+               <RELEASE_YEAR>2002</RELEASE_YEAR>
+               <PRICE>$9.99</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="14">
+         <NAME>2Pac</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Hip Hop</GENRE>
+         <SINGER>
+            <YEAR_STARTED_PERFORMING>1987</YEAR_STARTED_PERFORMING>
+            <YEAR_OF_BIRTH>1971</YEAR_OF_BIRTH>
+         </SINGER>
+         <ALBUMS>
+            <ALBUM ID="26" ArtistID="14">
+               <NAME>All Eyez on Me</NAME>
+               <RELEASE_YEAR>1996</RELEASE_YEAR>
+               <PRICE>$7.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="27" ArtistID="14">
+               <NAME>Better Dayz</NAME>
+               <RELEASE_YEAR>2002</RELEASE_YEAR>
+               <PRICE>$6.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="15">
+         <NAME>Ceca Raznatovic</NAME>
+         <COUNTRY>Serbia</COUNTRY>
+         <GENRE>Turbo-folk</GENRE>
+         <SINGER>
+            <YEAR_STARTED_PERFORMING>1988</YEAR_STARTED_PERFORMING>
+         </SINGER>
+         <ALBUMS>
+            <ALBUM ID="28" ArtistID="15">
+               <NAME>Poziv</NAME>
+               <RELEASE_YEAR>2013</RELEASE_YEAR>
+               <PRICE>$2.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="20">
+         <NAME>Dua Lipa</NAME>
+         <COUNTRY>UK</COUNTRY>
+         <GENRE>Pop</GENRE>
+         <SINGER>
+            <YEAR_STARTED_PERFORMING>2015</YEAR_STARTED_PERFORMING>
+         </SINGER>
+         <ALBUMS>
+            <ALBUM ID="29" ArtistID="20">
+               <NAME>Be the One</NAME>
+               <RELEASE_YEAR>2016</RELEASE_YEAR>
+               <PRICE>$22.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="16">
+         <NAME>Kygo</NAME>
+         <COUNTRY>Norway</COUNTRY>
+         <GENRE>Deep House</GENRE>
+         <GENRE>Progressive House</GENRE>
+         <DJ>
+            <YEAR_STARTED_PERFORMING>2009</YEAR_STARTED_PERFORMING>
+            <NET_WORTH>25,000,000</NET_WORTH>
+            <YEAR_OF_BIRTH>1991</YEAR_OF_BIRTH>
+         </DJ>
+         <ALBUMS>
+            <ALBUM ID="30" ArtistID="16">
+               <NAME>Cloud Nine</NAME>
+               <RELEASE_YEAR>2016</RELEASE_YEAR>
+               <PRICE>$11.99</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="17">
+         <NAME>David Guetta</NAME>
+         <COUNTRY>France</COUNTRY>
+         <GENRE>Deep House</GENRE>
+         <GENRE>Progressive House</GENRE>
+         <GENRE>Electronic</GENRE>
+         <DJ>
+            <YEAR_STARTED_PERFORMING>1980</YEAR_STARTED_PERFORMING>
+            <NET_WORTH>75,000,000</NET_WORTH>
+            <YEAR_OF_BIRTH>1967</YEAR_OF_BIRTH>
+         </DJ>
+         <ALBUMS>
+            <ALBUM ID="31" ArtistID="17">
+               <NAME>Nothing but the Beat</NAME>
+               <PRICE>$7.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="32" ArtistID="17">
+               <NAME>One love</NAME>
+               <RELEASE_YEAR>2009</RELEASE_YEAR>
+               <PRICE>$12.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="18">
+         <NAME>Robin Schulz</NAME>
+         <COUNTRY>France</COUNTRY>
+         <GENRE>Deep House</GENRE>
+         <DJ>
+            <YEAR_STARTED_PERFORMING>2013</YEAR_STARTED_PERFORMING>
+            <YEAR_OF_BIRTH>1987</YEAR_OF_BIRTH>
+         </DJ>
+         <ALBUMS>
+            <ALBUM ID="33" ArtistID="18">
+               <NAME>Sugar</NAME>
+               <RELEASE_YEAR>2015</RELEASE_YEAR>
+               <PRICE>$15.00</PRICE>
+            </ALBUM>
+            <ALBUM ID="34" ArtistID="18">
+               <NAME>Prayer</NAME>
+               <RELEASE_YEAR>2014</RELEASE_YEAR>
+               <PRICE>$17.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+      <ARTIST ID="19">
+         <NAME>Steve Aoki</NAME>
+         <COUNTRY>USA</COUNTRY>
+         <GENRE>Electronic</GENRE>
+         <DJ>
+            <YEAR_STARTED_PERFORMING>1996</YEAR_STARTED_PERFORMING>
+            <NET_WORTH>75,000,000</NET_WORTH>
+         </DJ>
+         <ALBUMS>
+            <ALBUM ID="35" ArtistID="19">
+               <NAME>Wonderland</NAME>
+               <RELEASE_YEAR>2012</RELEASE_YEAR>
+               <PRICE>$20.00</PRICE>
+            </ALBUM>
+         </ALBUMS>
+      </ARTIST>
+   </ARTISTS>
+   <RENTS>
+      <RENT ID="1" ClientID="24" CDID="1">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="2" ClientID="1" CDID="2">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/21/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="3" ClientID="16" CDID="3">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/25/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="4" ClientID="15" CDID="4">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="5" ClientID="27" CDID="5">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/27/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="6" ClientID="1" CDID="6">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="7" ClientID="8" CDID="7">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/22/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="8" ClientID="24" CDID="8">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/28/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="9" ClientID="34" CDID="9">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/05/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="10" ClientID="32" CDID="10">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="11" ClientID="19" CDID="11">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="12" ClientID="29" CDID="12">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="13" ClientID="1" CDID="13">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="14" ClientID="24" CDID="14">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="15" ClientID="2" CDID="15">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="16" ClientID="2" CDID="16">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="17" ClientID="34" CDID="17">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="18" ClientID="3" CDID="18">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="19" ClientID="17" CDID="19">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="20" ClientID="12" CDID="20">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="21" ClientID="4" CDID="21">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="22" ClientID="6" CDID="22">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="23" ClientID="18" CDID="23">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="24" ClientID="6" CDID="24">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/25/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="25" ClientID="4" CDID="25">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>01/26/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="26" ClientID="1" CDID="26">
+         <FROM_DATE>01/16/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/27/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="27" ClientID="1" CDID="27">
+         <FROM_DATE>01/16/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>01/24/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="28" ClientID="28" CDID="28">
+         <FROM_DATE>01/14/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="29" ClientID="30" CDID="29">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="30" ClientID="8" CDID="30">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="31" ClientID="10" CDID="31">
+         <FROM_DATE>01/11/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="32" ClientID="11" CDID="32">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="33" ClientID="23" CDID="33">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="34" ClientID="21" CDID="34">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="35" ClientID="32" CDID="35">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="36" ClientID="30" CDID="36">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="37" ClientID="4" CDID="37">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/25/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="38" ClientID="20" CDID="38">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/24/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="39" ClientID="30" CDID="39">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="40" ClientID="7" CDID="40">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/25/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="41" ClientID="1" CDID="41">
+         <FROM_DATE>01/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/22/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="42" ClientID="28" CDID="42">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="43" ClientID="2" CDID="43">
+         <FROM_DATE>01/14/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="44" ClientID="5" CDID="44">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="45" ClientID="33" CDID="45">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="46" ClientID="1" CDID="46">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="47" ClientID="18" CDID="47">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="48" ClientID="32" CDID="48">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="49" ClientID="8" CDID="49">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="50" ClientID="31" CDID="50">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="51" ClientID="9" CDID="51">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/27/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="52" ClientID="25" CDID="52">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="53" ClientID="18" CDID="53">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="54" ClientID="24" CDID="54">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="55" ClientID="34" CDID="55">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="56" ClientID="33" CDID="56">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="57" ClientID="17" CDID="57">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="58" ClientID="20" CDID="58">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="59" ClientID="7" CDID="59">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/19/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="60" ClientID="24" CDID="60">
+         <FROM_DATE>01/15/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="61" ClientID="18" CDID="61">
+         <FROM_DATE>01/18/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/26/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="62" ClientID="34" CDID="62">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="63" ClientID="12" CDID="63">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/25/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="64" ClientID="9" CDID="64">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="65" ClientID="4" CDID="65">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="66" ClientID="14" CDID="66">
+         <FROM_DATE>01/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="67" ClientID="11" CDID="67">
+         <FROM_DATE>01/11/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="68" ClientID="10" CDID="68">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/22/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="69" ClientID="16" CDID="69">
+         <FROM_DATE>01/15/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="70" ClientID="27" CDID="70">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="71" ClientID="1" CDID="71">
+         <FROM_DATE>01/17/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/29/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="72" ClientID="15" CDID="72">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="73" ClientID="11" CDID="73">
+         <FROM_DATE>01/15/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="74" ClientID="15" CDID="74">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="75" ClientID="30" CDID="75">
+         <FROM_DATE>01/20/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/27/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="76" ClientID="32" CDID="76">
+         <FROM_DATE>01/19/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/25/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="77" ClientID="17" CDID="77">
+         <FROM_DATE>01/10/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="78" ClientID="7" CDID="78">
+         <FROM_DATE>01/15/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>01/30/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="79" ClientID="29" CDID="1">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="80" ClientID="2" CDID="2">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/18/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="81" ClientID="30" CDID="3">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="82" ClientID="11" CDID="4">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/19/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="83" ClientID="12" CDID="5">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="84" ClientID="19" CDID="6">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/18/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="85" ClientID="28" CDID="7">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="86" ClientID="34" CDID="8">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="87" ClientID="33" CDID="9">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/19/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="88" ClientID="15" CDID="10">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>02/11/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="89" ClientID="31" CDID="11">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>02/18/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="90" ClientID="32" CDID="12">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>02/12/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="91" ClientID="14" CDID="13">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/14/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="92" ClientID="6" CDID="14">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/19/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="93" ClientID="7" CDID="15">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/19/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="94" ClientID="23" CDID="16">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/21/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="95" ClientID="7" CDID="17">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="96" ClientID="7" CDID="18">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>02/22/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="97" ClientID="20" CDID="19">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="98" ClientID="12" CDID="20">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/27/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="99" ClientID="22" CDID="21">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/27/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="100" ClientID="7" CDID="22">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/27/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="101" ClientID="13" CDID="23">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/27/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="102" ClientID="17" CDID="24">
+         <FROM_DATE>02/04/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="103" ClientID="7" CDID="25">
+         <FROM_DATE>02/05/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="104" ClientID="24" CDID="26">
+         <FROM_DATE>02/05/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="105" ClientID="10" CDID="27">
+         <FROM_DATE>02/06/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="106" ClientID="8" CDID="28">
+         <FROM_DATE>02/06/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="107" ClientID="16" CDID="29">
+         <FROM_DATE>02/06/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/18/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="108" ClientID="25" CDID="30">
+         <FROM_DATE>02/06/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/19/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="109" ClientID="3" CDID="31">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="110" ClientID="12" CDID="32">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/27/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="111" ClientID="20" CDID="33">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/24/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="112" ClientID="4" CDID="34">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/24/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="113" ClientID="20" CDID="35">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="114" ClientID="25" CDID="36">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="115" ClientID="24" CDID="37">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="116" ClientID="19" CDID="38">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="117" ClientID="1" CDID="39">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="118" ClientID="10" CDID="40">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="119" ClientID="10" CDID="41">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="120" ClientID="31" CDID="42">
+         <FROM_DATE>02/07/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="121" ClientID="20" CDID="43">
+         <FROM_DATE>02/09/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="122" ClientID="7" CDID="44">
+         <FROM_DATE>02/11/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="123" ClientID="10" CDID="45">
+         <FROM_DATE>02/11/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/19/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="124" ClientID="11" CDID="46">
+         <FROM_DATE>02/11/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/18/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="125" ClientID="25" CDID="47">
+         <FROM_DATE>02/11/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="126" ClientID="26" CDID="48">
+         <FROM_DATE>02/12/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>02/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="127" ClientID="20" CDID="49">
+         <FROM_DATE>02/12/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>02/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="128" ClientID="1" CDID="50">
+         <FROM_DATE>02/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="129" ClientID="32" CDID="51">
+         <FROM_DATE>02/12/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/21/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="130" ClientID="16" CDID="52">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/21/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="131" ClientID="19" CDID="53">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/22/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="132" ClientID="10" CDID="54">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="133" ClientID="4" CDID="55">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="134" ClientID="16" CDID="56">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/22/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="135" ClientID="16" CDID="57">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/24/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="136" ClientID="14" CDID="58">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/25/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="137" ClientID="34" CDID="59">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/19/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="138" ClientID="28" CDID="60">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="139" ClientID="9" CDID="61">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/17/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="140" ClientID="30" CDID="62">
+         <FROM_DATE>02/13/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/25/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="141" ClientID="6" CDID="63">
+         <FROM_DATE>02/15/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/25/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="142" ClientID="6" CDID="64">
+         <FROM_DATE>02/15/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/26/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="143" ClientID="21" CDID="65">
+         <FROM_DATE>02/15/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="144" ClientID="24" CDID="66">
+         <FROM_DATE>02/15/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="145" ClientID="22" CDID="67">
+         <FROM_DATE>02/16/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="146" ClientID="13" CDID="68">
+         <FROM_DATE>02/16/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/24/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="147" ClientID="21" CDID="69">
+         <FROM_DATE>02/17/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/22/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="148" ClientID="14" CDID="70">
+         <FROM_DATE>02/17/2020</FROM_DATE>
+         <RETURN_STATE>functional</RETURN_STATE>
+         <RETURN_DATE>02/25/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="149" ClientID="32" CDID="71">
+         <FROM_DATE>02/17/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/24/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="150" ClientID="15" CDID="72">
+         <FROM_DATE>02/18/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/20/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="151" ClientID="21" CDID="73">
+         <FROM_DATE>02/18/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="152" ClientID="5" CDID="74">
+         <FROM_DATE>02/18/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="153" ClientID="27" CDID="75">
+         <FROM_DATE>02/18/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="154" ClientID="15" CDID="76">
+         <FROM_DATE>02/18/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="155" ClientID="25" CDID="77">
+         <FROM_DATE>02/18/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/23/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="156" ClientID="17" CDID="78">
+         <FROM_DATE>02/18/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>02/26/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="157" ClientID="1" CDID="31">
+         <FROM_DATE>03/01/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/10/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="158" ClientID="16" CDID="32">
+         <FROM_DATE>03/01/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/09/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="159" ClientID="32" CDID="33">
+         <FROM_DATE>03/01/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/11/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="160" ClientID="12" CDID="34">
+         <FROM_DATE>03/01/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/08/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="161" ClientID="33" CDID="35">
+         <FROM_DATE>03/02/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/07/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="162" ClientID="14" CDID="36">
+         <FROM_DATE>03/02/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/16/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="163" ClientID="4" CDID="37">
+         <FROM_DATE>03/02/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/12/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="164" ClientID="1" CDID="50">
+         <FROM_DATE>03/05/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/14/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="165" ClientID="19" CDID="38">
+         <FROM_DATE>03/03/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/13/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="166" ClientID="16" CDID="39">
+         <FROM_DATE>03/05/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/14/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="167" ClientID="12" CDID="39">
+         <FROM_DATE>03/16/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/22/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="168" ClientID="14" CDID="39">
+         <FROM_DATE>03/23/2020</FROM_DATE>
+         <RETURN_STATE>0</RETURN_STATE>
+         <RETURN_DATE>03/29/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="169" ClientID="12" CDID="3">
+         <FROM_DATE>04/01/2020</FROM_DATE>
+         <RETURN_STATE>2</RETURN_STATE>
+         <RETURN_DATE>04/13/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="170" ClientID="27" CDID="19">
+         <FROM_DATE>04/01/2020</FROM_DATE>
+         <RETURN_STATE>2</RETURN_STATE>
+         <RETURN_DATE>04/12/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="171" ClientID="20" CDID="20">
+         <FROM_DATE>04/02/2020</FROM_DATE>
+         <RETURN_STATE>2</RETURN_STATE>
+         <RETURN_DATE>04/10/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="172" ClientID="2" CDID="21">
+         <FROM_DATE>04/03/2020</FROM_DATE>
+         <RETURN_STATE>2</RETURN_STATE>
+         <RETURN_DATE>04/14/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="173" ClientID="34" CDID="43">
+         <FROM_DATE>04/03/2020</FROM_DATE>
+         <RETURN_STATE>2</RETURN_STATE>
+         <RETURN_DATE>04/10/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="174" ClientID="14" CDID="44">
+         <FROM_DATE>04/03/2020</FROM_DATE>
+         <RETURN_STATE>2</RETURN_STATE>
+         <RETURN_DATE>04/11/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="175" ClientID="22" CDID="52">
+         <FROM_DATE>04/03/2020</FROM_DATE>
+         <RETURN_STATE>2</RETURN_STATE>
+         <RETURN_DATE>04/12/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="176" ClientID="17" CDID="63">
+         <FROM_DATE>04/04/2020</FROM_DATE>
+         <RETURN_STATE>2</RETURN_STATE>
+         <RETURN_DATE>04/13/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="177" ClientID="11" CDID="76">
+         <FROM_DATE>04/04/2020</FROM_DATE>
+         <RETURN_STATE>2</RETURN_STATE>
+         <RETURN_DATE>04/11/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="178" ClientID="11" CDID="12">
+         <FROM_DATE>04/04/2020</FROM_DATE>
+         <RETURN_STATE>damaged</RETURN_STATE>
+         <RETURN_DATE>04/14/2020</RETURN_DATE>
+      </RENT>
+      <RENT ID="179" ClientID="15" CDID="2">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="180" ClientID="23" CDID="6">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="181" ClientID="33" CDID="7">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="182" ClientID="19" CDID="9">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="183" ClientID="6" CDID="11">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="184" ClientID="34" CDID="22">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="185" ClientID="16" CDID="23">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="186" ClientID="13" CDID="24">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="187" ClientID="30" CDID="25">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="188" ClientID="23" CDID="26">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="189" ClientID="1" CDID="27">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="190" ClientID="6" CDID="29">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="191" ClientID="18" CDID="30">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="192" ClientID="33" CDID="32">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="193" ClientID="8" CDID="33">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="194" ClientID="1" CDID="35">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="195" ClientID="13" CDID="36">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="196" ClientID="18" CDID="37">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="197" ClientID="25" CDID="38">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="198" ClientID="29" CDID="39">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="199" ClientID="28" CDID="40">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="200" ClientID="13" CDID="41">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="201" ClientID="30" CDID="42">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="202" ClientID="16" CDID="45">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="203" ClientID="15" CDID="46">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="204" ClientID="20" CDID="47">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="205" ClientID="22" CDID="48">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="206" ClientID="8" CDID="49">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="207" ClientID="23" CDID="50">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="208" ClientID="29" CDID="51">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="209" ClientID="15" CDID="53">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="210" ClientID="3" CDID="54">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="211" ClientID="1" CDID="55">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="212" ClientID="17" CDID="56">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="213" ClientID="25" CDID="57">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="214" ClientID="5" CDID="58">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="215" ClientID="19" CDID="59">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="216" ClientID="5" CDID="60">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="217" ClientID="31" CDID="64">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="218" ClientID="23" CDID="66">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="219" ClientID="6" CDID="68">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="220" ClientID="5" CDID="69">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="221" ClientID="22" CDID="75">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="222" ClientID="29" CDID="77">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+      <RENT ID="223" ClientID="18" CDID="78">
+         <FROM_DATE>04/13/2020</FROM_DATE>
+      </RENT>
+   </RENTS>
+   <CDs>
+      <CD ID="1" AlbumID="1">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>functional</STATE>
+      </CD>
+      <CD ID="2" AlbumID="1">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="3" AlbumID="1">
+         <OCCUPIED>free</OCCUPIED>
+         <STATE>2</STATE>
+      </CD>
+      <CD ID="4" AlbumID="2">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="5" AlbumID="2">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="6" AlbumID="2">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>1</STATE>
+      </CD>
+      <CD ID="7" AlbumID="2">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="8" AlbumID="3">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="9" AlbumID="3">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="10" AlbumID="4">
+         <OCCUPIED>free</OCCUPIED>
+         <STATE>functional</STATE>
+      </CD>
+      <CD ID="11" AlbumID="4">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>slightly damaged</STATE>
+      </CD>
+      <CD ID="12" AlbumID="4">
+         <OCCUPIED>free</OCCUPIED>
+         <STATE>damaged</STATE>
+      </CD>
+      <CD ID="13" AlbumID="5">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="14" AlbumID="5">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="15" AlbumID="5">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="16" AlbumID="6">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>1</STATE>
+      </CD>
+      <CD ID="17" AlbumID="6">
+         <OCCUPIED>free</OCCUPIED>
+         <STATE>1</STATE>
+      </CD>
+      <CD ID="18" AlbumID="6">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>functional</STATE>
+      </CD>
+      <CD ID="19" AlbumID="7">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>2</STATE>
+      </CD>
+      <CD ID="20" AlbumID="7">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>2</STATE>
+      </CD>
+      <CD ID="21" AlbumID="7">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>2</STATE>
+      </CD>
+      <CD ID="22" AlbumID="8">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="23" AlbumID="8">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="24" AlbumID="9">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="25" AlbumID="9">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>functional</STATE>
+      </CD>
+      <CD ID="26" AlbumID="9">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="27" AlbumID="9">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>functional</STATE>
+      </CD>
+      <CD ID="28" AlbumID="10">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>1</STATE>
+      </CD>
+      <CD ID="29" AlbumID="10">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>1</STATE>
+      </CD>
+      <CD ID="30" AlbumID="11">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="31" AlbumID="11">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="32" AlbumID="12">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="33" AlbumID="12">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="34" AlbumID="12">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>1</STATE>
+      </CD>
+      <CD ID="35" AlbumID="12">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>1</STATE>
+      </CD>
+      <CD ID="36" AlbumID="13">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="37" AlbumID="13">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="38" AlbumID="13">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="39" AlbumID="13">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="40" AlbumID="14">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="41" AlbumID="14">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="42" AlbumID="15">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="43" AlbumID="16">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>2</STATE>
+      </CD>
+      <CD ID="44" AlbumID="16">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>2</STATE>
+      </CD>
+      <CD ID="45" AlbumID="17">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="46" AlbumID="17">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="47" AlbumID="17">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="48" AlbumID="18">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>slightly damaged</STATE>
+      </CD>
+      <CD ID="49" AlbumID="18">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>slightly damaged</STATE>
+      </CD>
+      <CD ID="50" AlbumID="19">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="51" AlbumID="19">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="52" AlbumID="20">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>2</STATE>
+      </CD>
+      <CD ID="53" AlbumID="20">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>1</STATE>
+      </CD>
+      <CD ID="54" AlbumID="20">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="55" AlbumID="21">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="56" AlbumID="21">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="57" AlbumID="22">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="58" AlbumID="23">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="59" AlbumID="23">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="60" AlbumID="24">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="61" AlbumID="24">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="62" AlbumID="25">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="63" AlbumID="26">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>2</STATE>
+      </CD>
+      <CD ID="64" AlbumID="27">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="65" AlbumID="28">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="66" AlbumID="29">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="67" AlbumID="30">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="68" AlbumID="31">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="69" AlbumID="32">
+         <OCCUPIED>occupied</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="70" AlbumID="32">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>functional</STATE>
+      </CD>
+      <CD ID="71" AlbumID="33">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="72" AlbumID="33">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="73" AlbumID="34">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="74" AlbumID="35">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="75" AlbumID="30">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+      <CD ID="76" AlbumID="31">
+         <OCCUPIED>0</OCCUPIED>
+         <STATE>2</STATE>
+      </CD>
+      <CD ID="77" AlbumID="34">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>1</STATE>
+      </CD>
+      <CD ID="78" AlbumID="35">
+         <OCCUPIED>1</OCCUPIED>
+         <STATE>0</STATE>
+      </CD>
+   </CDs>
+   <CLIENTS>
+      <CLIENT ID="1">
+         <NAME>Stephen</NAME>
+         <SURNAME>Sims</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Hollywood St.75</simpleAddress>
+         </ADDRESS>
+         <EMAIL>stephen.sims@example.com</EMAIL>
+         <PHONE_NUMBER>754-1234</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="2">
+         <NAME>Barney</NAME>
+         <SURNAME>Stinson</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Some St.75</simpleAddress>
+         </ADDRESS>
+         <EMAIL>barney.stinson@example.com</EMAIL>
+         <PHONE_NUMBER>755-1111</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="3">
+         <NAME>Walter</NAME>
+         <SURNAME>White</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Other St.55</simpleAddress>
+         </ADDRESS>
+         <EMAIL>walter.white@example.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="4">
+         <NAME>Ned</NAME>
+         <SURNAME>Stark</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Second St.3</simpleAddress>
+         </ADDRESS>
+         <EMAIL>ned.stark@starks.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="5">
+         <NAME>John</NAME>
+         <SURNAME>Snow</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Third St.2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>john.snow@almoststark.com</EMAIL>
+         <PHONE_NUMBER>754-1112</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="6">
+         <NAME>Ross</NAME>
+         <SURNAME>Geller</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Fourth St.5</simpleAddress>
+         </ADDRESS>
+         <EMAIL>ross.geller@friends.com</EMAIL>
+         <PHONE_NUMBER>755-1113</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="7">
+         <NAME>Thomas</NAME>
+         <SURNAME>Shelby</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Gypsy St.2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>tommy.shelby@peaky.com</EMAIL>
+         <PHONE_NUMBER>755-2222</PHONE_NUMBER>
+         <PHONE_NUMBER>755-2223</PHONE_NUMBER>
+         <PHONE_NUMBER>755-1111</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="8">
+         <NAME>Robb</NAME>
+         <SURNAME>Stark</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Unnamed St.2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>robb-stark@starks.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="9">
+         <NAME>Joey</NAME>
+         <SURNAME>Tribbiani</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Famous St.1</simpleAddress>
+         </ADDRESS>
+         <EMAIL>joey.tribbiani@friends.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="10">
+         <NAME>Lucas</NAME>
+         <SURNAME>Scott</SURNAME>
+         <ADDRESS>
+            <simpleAddress>First St.7</simpleAddress>
+         </ADDRESS>
+         <EMAIL>lucas.scott@onetreehill.com</EMAIL>
+         <PHONE_NUMBER>756-1111</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="11">
+         <NAME>Nathan</NAME>
+         <SURNAME>Scott</SURNAME>
+         <ADDRESS>
+            <simpleAddress>First St.8</simpleAddress>
+         </ADDRESS>
+         <EMAIL>lucas.scott@onetreehill.com</EMAIL>
+         <PHONE_NUMBER>756-2222</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="12">
+         <NAME>Peyton</NAME>
+         <SURNAME>Sawyer</SURNAME>
+         <ADDRESS>
+            <simpleAddress>First St.7</simpleAddress>
+         </ADDRESS>
+         <EMAIL>peyton_sawyer@onetreehill.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="13">
+         <NAME>Julian</NAME>
+         <SURNAME>Baker</SURNAME>
+         <ADDRESS>
+            <simpleAddress>First St.9</simpleAddress>
+         </ADDRESS>
+         <EMAIL>julian.baker@onetreehill.com</EMAIL>
+         <PHONE_NUMBER>756-3333</PHONE_NUMBER>
+         <PHONE_NUMBER>756-3334</PHONE_NUMBER>
+         <PHONE_NUMBER>756-3335</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="14">
+         <NAME>Eric</NAME>
+         <SURNAME>Taylor</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Eight St. 1</simpleAddress>
+         </ADDRESS>
+         <EMAIL>eric.taylor@fnl.com</EMAIL>
+         <PHONE_NUMBER>757-1111</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="15">
+         <NAME>Julie</NAME>
+         <SURNAME>Taylor</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Eight St. 1</simpleAddress>
+         </ADDRESS>
+         <EMAIL>julie.taylor@fnl.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="16">
+         <NAME>Jason</NAME>
+         <SURNAME>Street</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Eight St. 2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>jason-street@fnl.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="17">
+         <NAME>Matt</NAME>
+         <SURNAME>Saracen</SURNAME>
+         <EMAIL>matt_saracen@fnl.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="18">
+         <NAME>Tim</NAME>
+         <SURNAME>Riggins</SURNAME>
+         <ADDRESS>
+            <detailAddress>
+               <street>Eight St</street>
+               <number>3</number>
+            </detailAddress>
+         </ADDRESS>
+         <EMAIL>tim_riggins@fnl.com</EMAIL>
+         <PHONE_NUMBER>756-2222</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="19">
+         <NAME>James</NAME>
+         <SURNAME>McGill</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Ninth St.1</simpleAddress>
+         </ADDRESS>
+         <EMAIL>james_mcgill@bcs.com</EMAIL>
+         <PHONE_NUMBER>756-3333</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="20">
+         <NAME>Kimberly</NAME>
+         <SURNAME>Wexler</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Ninth St.1</simpleAddress>
+         </ADDRESS>
+         <EMAIL>kim_wexler@bcs.com</EMAIL>
+         <PHONE_NUMBER>756-4444</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="21">
+         <NAME>Ryan</NAME>
+         <SURNAME>Atwood</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Ninth St.2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>ryan_atwood@toc.com</EMAIL>
+         <PHONE_NUMBER>756-5555</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="22">
+         <NAME>Seth</NAME>
+         <SURNAME>Cohen</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Ninth St.2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>seth_cohen@toc.com</EMAIL>
+         <PHONE_NUMBER>756-6666</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="23">
+         <NAME>Marissa</NAME>
+         <SURNAME>Cooper</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Ninth St.3</simpleAddress>
+         </ADDRESS>
+         <EMAIL>marissa_cooper@toc.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="24">
+         <NAME>Summer</NAME>
+         <SURNAME>Roberts</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Ninth St.4</simpleAddress>
+         </ADDRESS>
+         <EMAIL>summer_roberts@toc.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="25">
+         <NAME>Sandy</NAME>
+         <SURNAME>Cohen</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Ninth St. 2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>sandy_cohen@toc.com</EMAIL>
+         <PHONE_NUMBER>756-7777</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="26">
+         <NAME>Kirsten</NAME>
+         <SURNAME>Cohen</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Ninth St. 2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>kirsten_cohen@toc.com</EMAIL>
+         <PHONE_NUMBER>756-8888</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="27">
+         <NAME>Jake</NAME>
+         <SURNAME>Peralta</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Tenth St.1</simpleAddress>
+         </ADDRESS>
+         <EMAIL>jake_peralta@bnn.com</EMAIL>
+         <PHONE_NUMBER>757-1111</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="28">
+         <NAME>Rosa</NAME>
+         <SURNAME>Diaz</SURNAME>
+         <EMAIL>rosa_diaz@bnn.com</EMAIL>
+      </CLIENT>
+      <CLIENT ID="29">
+         <NAME>Amy</NAME>
+         <SURNAME>Santiago</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Tenth St.1</simpleAddress>
+         </ADDRESS>
+         <EMAIL>amy_santiago@bnn.com</EMAIL>
+         <PHONE_NUMBER>757-2222</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="30">
+         <NAME>Charles</NAME>
+         <SURNAME>Boyke</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Tenth St.2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>charles_boyle@bnn.com</EMAIL>
+         <PHONE_NUMBER>757-3333</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="31">
+         <NAME>Terry</NAME>
+         <SURNAME>Jeffords</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Tenth St.3</simpleAddress>
+         </ADDRESS>
+         <EMAIL>t.jeffords@bnn.com</EMAIL>
+         <PHONE_NUMBER>757-4444</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="32">
+         <NAME>Daenerys</NAME>
+         <SURNAME>Targaryen</SURNAME>
+         <ADDRESS>
+            <detailAddress>
+               <street>Eleventh St</street>
+               <number>1</number>
+            </detailAddress>
+         </ADDRESS>
+         <EMAIL>daenerys-stormborn@targaryen.com</EMAIL>
+         <PHONE_NUMBER>757-5555</PHONE_NUMBER>
+         <PHONE_NUMBER>757-6666</PHONE_NUMBER>
+         <PHONE_NUMBER>757-7777</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="33">
+         <NAME>Tyrion</NAME>
+         <SURNAME>Lannister</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Eleventh St.2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>the_imp@lannister.com</EMAIL>
+         <PHONE_NUMBER>757-8888</PHONE_NUMBER>
+      </CLIENT>
+      <CLIENT ID="34">
+         <NAME>Jon</NAME>
+         <SURNAME>Arryn</SURNAME>
+         <ADDRESS>
+            <simpleAddress>Up in the Clouds St. 2</simpleAddress>
+         </ADDRESS>
+         <EMAIL>jon-of-the-eyrie@arryn.com</EMAIL>
+      </CLIENT>
+   </CLIENTS>
+</SYSTEM>
